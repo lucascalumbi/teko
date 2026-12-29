@@ -43,6 +43,8 @@ As pastas vazias possuem `.gitkeep` apenas para manter a estrutura no Git; remov
 ## Documentação
 
 - [`docs/README.md`](docs/README.md) — índice geral da documentação
+- [`docs/plano-implementacao-agente.md`](docs/plano-implementacao-agente.md) — plano detalhado de implementação para agentes
+- [`AGENTS.md`](AGENTS.md) — instruções resumidas para agentes de código
 - [`docs/arquitetura.md`](docs/arquitetura.md) — stack, monorepo, módulos nativos, painel web local e riscos
 - [`docs/requisitos.md`](docs/requisitos.md) — requisitos e regras de negócio
 - [`docs/backlog-mvp.md`](docs/backlog-mvp.md) — histórias e critérios de aceite

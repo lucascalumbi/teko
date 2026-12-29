@@ -17,6 +17,7 @@
 | `docs/design/telas-e-fluxos.md` | Mapa de navegação, fluxos principais, inventário de telas e wireframes de baixa fidelidade |
 | `prototype/index.html` + `prototype/README.md` | Protótipo navegável em HTML/CSS/JS (arquivo único, offline), com dados fictícios e cobertura dos fluxos principais |
 | [`README.md`](../README.md) | Visão geral do repositório, estrutura de pastas e próximos passos |
+| `docs/plano-implementacao-agente.md` | Plano detalhado de implementação por fases para agentes de código |
 
 > Documentos internos de pesquisa de mercado e benchmark não fazem parte deste repositório público.
 
